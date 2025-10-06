@@ -1,0 +1,1 @@
+export const API_URL = 'https://seizure-detection-using-eeg-deployment.onrender.com';

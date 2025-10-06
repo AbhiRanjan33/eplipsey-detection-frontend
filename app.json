@@ -1,17 +1,19 @@
 {
   "expo": {
-    "name": "Minor-V",
-    "slug": "Minor-V",
+    "name": "Epilepsy Detection App",
+    "slug": "epilepsy-detection-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "minorv",
+    "scheme": "epilepsydetection",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.abhi.epilepsydetection",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "privacy": "https://your-privacy-policy.netlify.app",
+    "extra": {
+      "eas": {
+        "projectId": "17821b1e-c52f-47e8-ab88-949a7b6f1d37"
+      }
     }
   }
 }
